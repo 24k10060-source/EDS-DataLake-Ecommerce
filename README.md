@@ -1,4 +1,3 @@
-
 # EDS DATA LAKE E-COMMERCE
 
 Implementasi Rancangan Arsitektur Data Lake End-to-End
